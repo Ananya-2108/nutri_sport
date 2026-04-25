@@ -1,0 +1,31 @@
+id,name,calories,protein,carbs,fat,unit
+1,Chicken Breast (Grilled),165,31,0,3.6,100g
+2,Brown Rice (Cooked),111,2.6,23,0.9,100g
+3,Broccoli (Steamed),35,2.4,7,0.4,100g
+4,Oatmeal (Plain),68,2.4,12,1.4,100g
+5,Greek Yogurt (Non-fat),59,10,3.6,0.4,100g
+6,Salmon (Grilled),208,20,0,13,100g
+7,Sweet Potato (Baked),86,1.6,20,0.1,100g
+8,Almonds,579,21,22,50,100g
+9,Egg (Boiled),155,13,1.1,11,100g
+10,Avocado,160,2,8.5,15,100g
+11,Spinach (Raw),23,2.9,3.6,0.4,100g
+12,Quinoa (Cooked),120,4.4,21,1.9,100g
+13,Banana,89,1.1,23,0.3,100g
+14,Apple,52,0.3,14,0.2,100g
+15,Peanut Butter,588,25,20,50,100g
+16,Milk (Whole),61,3.2,4.8,3.3,100ml
+17,Protein Powder (Whey),390,80,5,5,100g
+18,Tofu (Firm),83,10,1.2,5,100g
+19,Lentils (Cooked),116,9,20,0.4,100g
+20,Pasta (Whole Wheat),124,5,27,0.5,100g
+21,Chicken Tandoori,260,30,5,12,100g
+22,Paneer Tikka,280,18,6,20,100g
+23,Dosa (Plain),168,4,29,4,1 piece
+24,Idli,58,2,12,0.1,1 piece
+25,Sambar,60,3,8,2,100ml
+26,Fish Curry,150,20,4,6,100g
+27,Chapati,120,3,25,1,1 piece
+28,Mutton Biryani,290,15,35,10,100g
+29,Greek Salad,115,3,8,9,100g
+30,Whey Protein Shake,120,24,3,1,1 scoop
